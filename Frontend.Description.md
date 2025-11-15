@@ -34,33 +34,7 @@ npm run dev
 npm run build
 npm run preview
 ```
----
 
-# 📦 Используемые библиотеки
-
-## 🧩 Основные зависимости
-
-| Библиотека | Назначение |
-|-----------|------------|
-| **react / react-dom** | Основной UI-фреймворк |
-| **react-router-dom** | Маршрутизация |
-| **mobx / mobx-react-lite** | Управление состоянием |
-| **axios** | Работа с HTTP-запросами |
-| **classnames** | Генерация классов |
-| **tailwindcss** | Utility-CSS фреймворк |
-| **@tailwindcss/vite** | Интеграция Tailwind с Vite |
-
-
-## 🛠 Dev-зависимости
-
-| Библиотека | Назначение |
-|-----------|------------|
-| **vite** | Bundler + Dev сервер |
-| **@vitejs/plugin-react** | Поддержка React fast refresh |
-| **typescript** | Типизация |
-| **eslint + плагины** | Линтинг |
-| **postcss / autoprefixer** | Tailwind-pipeline |
-| **type-definitions** | Типы для React, Node и др. |
 
 
 ## 📁 Структура репозитория (кратко)
@@ -101,4 +75,32 @@ npm run preview
 - `core/tailwind`
 - Темизация  
 - Собственные модули оформления
+
+---
+
+# 📦 Используемые библиотеки
+
+## 🧩 Основные зависимости
+
+| Библиотека | Назначение |
+|-----------|------------|
+| **react / react-dom** | Основной UI-фреймворк |
+| **react-router-dom** | Маршрутизация |
+| **mobx / mobx-react-lite** | Управление состоянием |
+| **axios** | Работа с HTTP-запросами |
+| **classnames** | Генерация классов |
+| **tailwindcss** | Utility-CSS фреймворк |
+| **@tailwindcss/vite** | Интеграция Tailwind с Vite |
+
+
+## 🛠 Dev-зависимости
+
+| Библиотека | Назначение |
+|-----------|------------|
+| **vite** | Bundler + Dev сервер |
+| **@vitejs/plugin-react** | Поддержка React fast refresh |
+| **typescript** | Типизация |
+| **eslint + плагины** | Линтинг |
+| **postcss / autoprefixer** | Tailwind-pipeline |
+| **type-definitions** | Типы для React, Node и др. |
 
