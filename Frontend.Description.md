@@ -96,7 +96,6 @@ npm run preview
 ## **3️⃣ Axios — API слой**
 - Общая axios-конфигурация в `core/api/axios`
 - Сервисы в `common/api/services`
-- Централизованная обработка ошибок
 
 ## **4️⃣ TailwindCSS — стиль интерфейса**
 - `core/tailwind`
