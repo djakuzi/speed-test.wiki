@@ -62,6 +62,16 @@ npm run start:prod
 
 ---
 
+# 📁 Стэк технологий
+
+- **NestJS 11**
+- **Swagger**
+- **Axios**
+- **SWC** (быстрая сборка)
+- **Express** (платформа Nest)
+
+---
+
 # 📁 Структура проекта (кратко)
 
 ```
@@ -87,72 +97,7 @@ src/
 
 ---
 
-## 🔌 API модули
-
-### **Geolocation API**
-Путь: `/api/geolocation`
-
-Содержит:
-- `geolocation.controller.ts`
-- `geolocation.service.ts`
-- `dto/geolocationResponse.dto.ts`
-- Swagger-декораторы
-- Стратегии и интерфейсы работы с внешним API
-
-### **Speed API**
-Путь: `/api/speed`
-
-Содержит:
-- `speed.controller.ts`
-- `speed.service.ts`
-- `decorators` (upload / download / ping)
-- Swagger-файл `speed.swagger.ts`
-
----
-
-## 🌍 Внешние сервисы
-
-Бэкенд обращается к внешнему API геолокации:
-
-```
-https://ip-api.com/
-```
-
-Используется для получения:
-- города
-- страны
-- координат
-- ASN-провайдера
-- timezone
-- IP-адреса клиента
-
-Запросы выполняются через `axios`.
-
----
-
-## ⚙️ Конфигурация `.env`
-
-```
-# BACKEND Settings
-BACKEND_PORT = '2468'
-BACKEND_HOST = ''
-
-# FRONTEND Settings
-FRONTEND_HOST = 'localhost'
-FRONTEND_PORT = '3000'
-
-NODE_MODE = 'DEV'
-
-# CORS Settings
-CORS_ENABLED = 'true'
-CORS_METHODS = 'GET,POST,PUT,DELETE,OPTIONS'
-CORS_ALLOWED_HEADERS = 'Content-Type,Authorization,Accept,Access-Control-Allow-Origin'
-CORS_CREDENTIALS = 'true'
-```
-
----
-
-## 🧱 Модуль конфигурации (core/config)
+# 🧱 Модуль конфигурации (core/config)
 
 Файлы:
 ```
@@ -170,86 +115,6 @@ core/config/configs/apiGeolocationUrl.ts
 
 ---
 
-## 🛡 Глобальная обработка ошибок
-
-Фильтр:  
-`src/common/filter/baseApi.filter.ts`
-
-Основные задачи:
-- перехват всех исключений
-- преобразование ошибок в единый формат ответа
-- логическое парсирование статуса и сообщения (`parseException.util.ts`)
-
----
-
-## 📚 Swagger
-
-Проект использует кастомную сборку Swagger-модулей.
-
-### Модуль Swagger API
-
-```
-src/swagger/api/api.module.ts
-```
-
-### Точка входа: `/api/docs/`
-
-Генерируется через:
-
-```
-CONFIG_SWAGGER_API
-```
-
-Пример структуры:
-
-```
-/api/docs/
-  speed      — документация speed-модуля
-  geolocation — документация геолокации
-```
-
----
-# KnowNet — Backend Documentation
-
-Документация серверной части проекта **KnowNet**, построенной на NestJS.  
-Здесь собрана краткая сводка по архитектуре, структуре директорий, конфигурации, использованию Swagger и внешних сервисов.
-
----
-
-## 🚀 Стэк технологий
-
-- **NestJS 11**
-- **Swagger**
-- **Axios**
-- **SWC** (быстрая сборка)
-- **Express** (платформа Nest)
-
----
-
-## 📁 Структура проекта (кратко)
-
-```
-src/
-├── api/                     — публичные API-модули
-│   ├── geolocation/         — модуль геолокации
-│   └── speed/               — модуль speed-тестов
-│
-├── common/                  — переиспользуемые части
-│   ├── filter/              — обработчики ошибок
-│   ├── scripts/             — фабрики, utils, html helpers
-│   └── types/               — общие типы
-│
-├── core/                    — ядро проекта
-│   ├── config/              — конфигурации и Swagger
-│   └── lib/                 — общие библиотеки
-│
-├── swagger/                 — модули Swagger
-├── websocket/               — ws-модуль (будущий)
-├── app.module.ts
-├── main.ts
-```
-
----
 
 # 🏗 Архитектура 
 
