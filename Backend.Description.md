@@ -97,25 +97,6 @@ src/
 
 ---
 
-# 🧱 Модуль конфигурации (core/config)
-
-Файлы:
-```
-core/config/config.module.ts
-core/config/configs/main.config.ts
-core/config/configs/swagger.config.ts
-core/config/configs/apiGeolocationUrl.ts
-```
-
-Назначение:
-- загрузка env
-- настройка CORS
-- настройка Swagger
-- передача конфигураций в Nest модули
-
----
-
-
 # 🏗 Архитектура 
 
 ## 1.Ядро ('/core')
@@ -145,3 +126,23 @@ core/config/configs/apiGeolocationUrl.ts
 - timezone  
 
 URL собирается фабрикой `createUrlGeolocation.fabric.ts`.
+
+---
+
+# 🧱 Модуль конфигурации (core/config)
+
+Файлы:
+```
+core/config/config.module.ts
+core/config/configs/main.config.ts
+core/config/configs/swagger.config.ts
+core/config/configs/apiGeolocationUrl.ts
+```
+
+Назначение:
+- загрузка env
+- настройка CORS
+- настройка Swagger
+- передача конфигураций в Nest модули
+
+
