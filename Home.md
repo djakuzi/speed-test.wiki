@@ -1,6 +1,6 @@
 # KnowNet — Project Documentation
 
-## 👉 Frontend(Frontend)
+## 👉 [Frontend](Frontend](https://github.com/djakuzi/speed-test/wiki/Frontend)
 
 
 ## 👉 Backend
