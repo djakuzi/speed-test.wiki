@@ -7,7 +7,7 @@ Swagger используется в проекте KnowNet для автомат
 # Структура API:
 
 ```
-/api/docs/
+[host]/api/docs/
   speed      — документация speed теста
   geolocation — документация геолокации
 ```
